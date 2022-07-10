@@ -1,20 +1,17 @@
 
 
-## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)    
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)    
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-## Migration Guide
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-## Communication
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-## Information
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
-
-
-
+## Home
+* [Welcome](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)    
+* [Overview](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+## Basic CLI Usage
+* [Command Help](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Config Command](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Auto-login command](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Emulator command](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [Detect Command](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Define path of input files](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Define Android devices](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Generate screenshots](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Generate accessibility reports](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Generate screenshots of errors](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+  * [Uses all the tools to detect accessibility issues](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
