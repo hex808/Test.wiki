@@ -79,7 +79,6 @@ python accessibility_tool.py config auto_login --setting username:passwd
 python accessibility_tool.py config auto_login --delete
 ```
 
-
 #### Emulator Command
 ```
 Usage: accessibility_tool.py config emulator [OPTIONS]
