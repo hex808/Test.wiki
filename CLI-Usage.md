@@ -1,5 +1,7 @@
 # Basic CLI Usage
-```
+```console
+foo@bar AccessibilityTool % python accessibility_tool.py --help
+
 Usage: accessibility_tool.py [options] command [args]...
 
   Android Accessibility Tool
@@ -23,7 +25,9 @@ For help with an individual command run `python accessibility_tool.py <command> 
 
 ### Config Command
 
-```
+```console
+foo@bar AccessibilityTool % python accessibility_tool.py config --help
+
 Usage: accessibility_tool.py config [options] command [args]...
 
   Manage config.
@@ -37,7 +41,9 @@ Commands:
 
 ```
 #### Auto_login Command
-```
+```console
+foo@bar AccessibilityTool % python accessibility_tool.py config auto_login --help
+
 Usage: accessibility_tool.py config auto_login [options]
 
   Set up User credentials and apk information for auto login.
@@ -80,7 +86,9 @@ python accessibility_tool.py config auto_login --delete
 ```
 
 #### Emulator Command
-```
+```console
+foo@bar AccessibilityTool % python accessibility_tool.py config emulator --help
+
 Usage: accessibility_tool.py config emulator [OPTIONS]
 
   Set up Android emulators for testing App Accessibility.
@@ -107,7 +115,9 @@ python accessibility_tool.py config emulator --delete
 ```
 ### Detect Command
 ```
-Usage: accessibility_tool.py detect [OPTIONS]
+foo@bar AccessibilityTool % python accessibility_tool.py detect --help
+
+Usage: accessibility_tool.py detect [options]
 
   Detect Accessibility issues.
 
@@ -119,10 +129,34 @@ Options:
   --scan                   Uses Xbot to scan to generate screenshots.
   --ui, --u                Uses UI Checker to generate accessibility report of
                            UI in json format
-  --screenshot, --s        Uses OwlEye to generate screenshots of errors
   --screenshot_issue, --s  Uses OwlEye to generate screenshots of errors
-  --gcam, --gc             Uses OwlEye to generate screenshots of errors
   --all, --a               Uses all the tools(Xbot, UI checker, deer and
                            OwlEye)
   --help                   Show this message and exit.
+```
+#### Define path of input files
+```bash
+# Default path will be ./input
+python accessibility_tool.py --input ./input
+```
+#### Define Android devices
+```bash
+# Uses device to test accessibility issues
+python accessibility_tool.py --input ./input
+```
+#### Generate screenshots
+```bash
+python accessibility_tool.py --scan
+```
+#### Generate accessibility report in json format
+```bash
+python accessibility_tool.py --ui
+```
+#### Generate screenshots of errors
+```bash
+python accessibility_tool.py --screenshot_issue
+```
+#### Uses all the tools to detect accessibility issues.
+```bash
+python accessibility_tool.py --all
 ```
