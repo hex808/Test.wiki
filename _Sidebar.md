@@ -1,7 +1,7 @@
 
 
 ## Home
-* [Welcome](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)    
+* [Welcome](https://github.com/hex808/Test/wiki)    
 * [Overview](https://github.com/hex808/Test/wiki#overview)
 ## Basic CLI Usage
 * [Command Help](https://github.com/hex808/Test/wiki/CLI-Usage#command-help)
