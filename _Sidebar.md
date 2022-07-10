@@ -2,7 +2,7 @@
 
 ## Home
 * [Welcome](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)    
-* [Overview](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Overview](https://github.com/hex808/Test/wiki#overview)
 ## Basic CLI Usage
 * [Command Help](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [Config Command](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
