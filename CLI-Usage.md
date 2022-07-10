@@ -36,8 +36,7 @@ Commands:
   emulator    Set up Android emulators for testing App Accessibility.
 
 ```
-#### Subcommand
-##### Auto_login Command
+#### Auto_login Command
 ```
 Usage: accessibility_tool.py config auto_login [options]
 
@@ -78,7 +77,7 @@ python accessibility_tool.py config auto_login --delete
 ```
 
 
-##### Emulator Command
+#### Emulator Command
 ```
 Usage: accessibility_tool.py config emulator [OPTIONS]
 
