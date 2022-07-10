@@ -15,3 +15,11 @@
   * [Generate accessibility reports](https://github.com/hex808/Test/wiki/CLI-Usage#generate-accessibility-report-in-json-format)
   * [Generate screenshots of errors](https://github.com/hex808/Test/wiki/CLI-Usage#generate-screenshots-of-errors)
   * [Uses all the tools to detect accessibility issues](https://github.com/hex808/Test/wiki/CLI-Usage#uses-all-the-tools-to-detect-accessibility-issues)
+## Config File
+* [Schema](https://github.com/hex808/Test/wiki/Config-File#schema)
+* [Path Settings](https://github.com/hex808/Test/wiki/Config-File#path-settings)
+* [Auto-login Settings](https://github.com/hex808/Test/wiki/Config-File#auto-login-settings)
+* [Facebook Account Setting](https://github.com/hex808/Test/wiki/Config-File#facebook-account-setting)
+* [Emulator Settings](https://github.com/hex808/Test/wiki/Config-File#emulator-settings)
+* [Other Settings](https://github.com/hex808/Test/wiki/Config-File#other-settings)
+* [Example](https://github.com/hex808/Test/wiki/Config-File#example)
