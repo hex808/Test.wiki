@@ -55,26 +55,27 @@ Options:
 
 ```
 ##### Use username and password
-Use username and password to log in to the app and define the activity name and the package name of the login page.
 
 ```Bash
+# Use username and password to log in to the app and define the activity name and the package name of the login page.
 python accessibility_tool.py config auto_login --pass username:passwd:.ui.authentication.mediaauth.AuthActivity:com.Alltrails.alltrails
 ```
 ##### Use Facebook
-**Use a Facebook account to log in to the app and define the activity name and the package name of the login page**
 
 ```Bash
+# Use a Facebook account to log in to the app and define the activity name and the package name of the login page
 python accessibility_tool.py config auto_login --facebook .ui.authentication.mediaauth.AuthActivity:com.Alltrails.alltrails
 ```
 ##### Default Facebook setting
-**Set up a default facebook account that will be used to log in to the system**
 
 ```Bash
+# Set up a default facebook account that will be used to log in to the system
 python accessibility_tool.py config auto_login --setting username:passwd
 ```
 ##### Delete auto-login configs
-**Delete auto-login configs**
+
 ```Bash
+# Delete auto-login configs
 python accessibility_tool.py config auto_login --delete
 ```
 
@@ -90,4 +91,18 @@ Options:
                       [name].
   --delete, --d TEXT  Format:[alias], delete an [alias].
   --help              Show this message and exit.
+```
+##### Add alias for emulators
+```Bash
+# Add alias "test" for the emulator "emulator-5554"
+python accessibility_tool.py config emulator --add test:emulator-5554
+
+# Add aliases for multiple emulators
+python accessibility_tool.py config emulator --add test:emulator-5554 --add test2:emulator-5556
+```
+
+##### Delete emulator configs
+```Bash
+# Add alias "test" for the emulator "emulator-5554"
+python accessibility_tool.py config emulator --delete
 ```
