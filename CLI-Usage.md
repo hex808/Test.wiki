@@ -105,3 +105,24 @@ python accessibility_tool.py config emulator --add test:emulator-5554 --add test
 # Add alias "test" for the emulator "emulator-5554"
 python accessibility_tool.py config emulator --delete
 ```
+### Detect Command
+```
+Usage: accessibility_tool.py detect [OPTIONS]
+
+  Detect Accessibility issues.
+
+Options:
+  --input, --i DIRECTORY   The path of files that are being detected
+                           [default: ./input]
+  --device, --d TEXT       Uses device to test accessibility issues  [default:
+                           phone-vertical, phone-horizontal]
+  --scan                   Uses Xbot to scan to generate screenshots.
+  --ui, --u                Uses UI Checker to generate accessibility report of
+                           UI in json format
+  --screenshot, --s        Uses OwlEye to generate screenshots of errors
+  --screenshot_issue, --s  Uses OwlEye to generate screenshots of errors
+  --gcam, --gc             Uses OwlEye to generate screenshots of errors
+  --all, --a               Uses all the tools(Xbot, UI checker, deer and
+                           OwlEye)
+  --help                   Show this message and exit.
+```
