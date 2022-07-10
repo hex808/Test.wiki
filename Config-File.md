@@ -25,7 +25,7 @@ sdk_platform_path:
   /home/foo/Android/Sdk
 ```
 
-## Auto-login seetings
+## Auto-login settings
 Set up auto-login configs.
 1. For Facebook:
 ```yaml
