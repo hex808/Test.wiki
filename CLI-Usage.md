@@ -54,24 +54,25 @@ Options:
   --help                Show this message and exit.
 
 ```
-
-##### Use username and password to log in to the app and define the activity name and the package name of the login page
+##### Log in using username and password
+Use username and password to log in to the app and define the activity name and the package name of the login page.
 
 ```Bash
 python accessibility_tool.py config auto_login --pass username:passwd:.ui.authentication.mediaauth.AuthActivity:com.Alltrails.alltrails
 ```
-
-**Use a facebook account to log in to the app and define the activity name and the package name of the login page**
+##### Log in using Facebook
+**Use a Facebook account to log in to the app and define the activity name and the package name of the login page**
 
 ```Bash
 python accessibility_tool.py config auto_login --facebook .ui.authentication.mediaauth.AuthActivity:com.Alltrails.alltrails
 ```
+##### Default Facebook setting
 **Set up a default facebook account that will be used to log in to the system**
 
 ```Bash
 python accessibility_tool.py config auto_login --setting username:passwd
 ```
-
+##### Delete auto-login configs
 **Delete auto-login configs**
 ```Bash
 python accessibility_tool.py config auto_login --delete
