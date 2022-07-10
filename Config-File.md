@@ -49,6 +49,7 @@ default_facebook: # default Facebook account
   password: '1234'
   username: '912345'
 ```
+## Emulator Settings
 ### Default emulators
 ```yaml
 emulators:
