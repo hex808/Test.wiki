@@ -142,7 +142,7 @@ python accessibility_tool.py --input ./input
 #### Define Android devices
 ```bash
 # Uses device to test accessibility issues
-python accessibility_tool.py --input ./input
+python accessibility_tool.py --d phone-vertical
 ```
 #### Generate screenshots
 ```bash
