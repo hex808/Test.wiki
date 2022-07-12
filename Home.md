@@ -11,6 +11,11 @@ Following features have been provided by our tool:
 - Multithreading has been supported to speed up issue detection.
 
 ## Get Started
+
+### System requirements
+
+Currently **Accessibility Tool** only supports Linux and MAC OSX.
+  
 ### Environment Setup
 
 `cd AccessibilityTool`
