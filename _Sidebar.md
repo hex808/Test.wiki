@@ -1,6 +1,5 @@
 
-## Home
-* [Welcome](https://github.com/hex808/Test/wiki)    
+## Home   
 * [Overview](https://github.com/hex808/Test/wiki#overview)
 * [Get Started](https://github.com/hex808/Test/wiki#get-started)
 ## Basic CLI Usage
