@@ -14,7 +14,7 @@ Following features have been provided by our tool:
 
 ### System requirements
 
-Currently **Accessibility Tool** only supports Linux and MAC OSX.
+Currently **Accessibility Tool** only supports Linux and macOS.
   
 ### Environment Setup
 
