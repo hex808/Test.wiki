@@ -2,6 +2,7 @@
 ## Home
 * [Welcome](https://github.com/hex808/Test/wiki)    
 * [Overview](https://github.com/hex808/Test/wiki#overview)
+* [Get Started](https://github.com/hex808/Test/wiki#get-started)
 ## Basic CLI Usage
 * [Command Help](https://github.com/hex808/Test/wiki/CLI-Usage#command-help)
 * [Config Command](https://github.com/hex808/Test/wiki/CLI-Usage#config-command)
