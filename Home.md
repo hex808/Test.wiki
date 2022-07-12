@@ -14,7 +14,12 @@ Following features have been provided by our tool:
 ### Environment Setup
 
 `cd AccessibilityTool`
+
 `conda create --name <env> --file requirement.txt`
+
+If the packages installation failed, try to use `pip install <package_name>`
+
+### Usage
 
 If this is your first time with Accessibility Tool you might want to read the following pages:
 
