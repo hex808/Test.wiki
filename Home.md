@@ -11,6 +11,11 @@ Following features have been provided by our tool:
 - Multithreading has been supported to speed up issue detection.
 
 ## Get Started
+### Environment Setup
+
+`cd AccessibilityTool`
+`conda create --name <env> --file requirement.txt`
+
 If this is your first time with Accessibility Tool you might want to read the following pages:
 
 - [CLI-Usage](https://github.com/hex808/Test/wiki/CLI-Usage)
