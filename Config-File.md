@@ -69,6 +69,7 @@ emulators:
 ```yaml
 font_size: "normal"
 dark_mode: "false"
+arm64: "false" #if your devices are using arm64 architecture
 ```
 # Example
 ```yaml
@@ -109,4 +110,5 @@ sdk_platform_path:
   /home/foo/Android/Sdk
 font_size: "normal"
 dark_mode: "false"
+arm64: "false"
 ```
