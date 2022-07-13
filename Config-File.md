@@ -69,7 +69,7 @@ emulators:
 ```yaml
 font_size: "normal"
 dark_mode: "false"
-arm64: "false" #if your devices are using arm64 architecture
+arm64: "true" # true if your devices are using arm64 architecture, otherwise false
 ```
 # Example
 ```yaml
